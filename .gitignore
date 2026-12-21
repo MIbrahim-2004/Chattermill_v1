@@ -1,0 +1,32 @@
+# Environment & Secrets (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environment & Caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local Runtime Data (ChromaDB persistence, temp uploads)
+data/
+
+# Frontend Dependencies & Build Artifacts (Track 4)
+node_modules/
+dist/
+
+# OS & IDE Clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
